@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsh Satpute | B.Tech Computer Engineering</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: DM Serif Display (headings) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR — Fixed at top, highlights active section
+       ============================================================ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <!-- Your name / logo mark -->
+      <a href="#hero" class="nav-logo">HS<span class="accent-dot">.</span></a>
+
+      <!-- Hamburger button (visible on mobile only) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Nav links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#bio"      class="nav-link">Bio</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#extra"    class="nav-link">Activities</a></li>
+        <li><a href="#contact"  class="nav-link cta-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <!-- Decorative vertical line -->
+      <div class="hero-line"></div>
+
+      <p class="hero-tag">First Year · B.Tech Computer Engineering</p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="accent">Harsh Satpute</span>.<br/>
+        Building things,<br/><em>one line at a time.</em>
+      </h1>
+      <p class="hero-sub">
+        <!-- EDIT: your one-line tagline -->
+        Curious engineer · Problem solver · Lifelong learner
+      </p>
+      <div class="hero-actions">
+        <a href="#bio" class="btn btn-primary">Learn About Me</a>
+        <a href="#projects" class="btn btn-outline">See My Work</a>
+      </div>
+    </div>
+
+    <!-- Decorative background grid -->
+    <div class="hero-grid" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============================================================
+       BIO & JOURNEY SECTION
+       ============================================================ -->
+  <section id="bio" class="section">
+    <div class="container">
+
+      <div class="section-label">01 · Bio &amp; Journey</div>
+      <h2 class="section-title">Who I Am</h2>
+
+      <div class="bio-grid">
+        <!-- Left: avatar placeholder -->
+        <div class="bio-avatar-wrap">
+          <div class="bio-avatar">
+            <!-- EDIT: replace with <img src="your-photo.jpg" alt="Your Name"> -->
+            <span class="avatar-initials"><img src="photoshop edited.jpg" alt="Your Name"></span>
+          </div>
+          <!-- Quick-facts card -->
+          <div class="bio-facts">
+            <div class="fact-row"><span class="fact-label">College</span><span class="fact-val"><!-- EDIT --> MIT Acadamy Of Enngineering</span></div>
+            <div class="fact-row"><span class="fact-label">Year</span><span class="fact-val">First Year (2025-26)</span></div>
+            <div class="fact-row"><span class="fact-label">Branch</span><span class="fact-val">Computer Engineering</span></div>
+            <div class="fact-row"><span class="fact-label">City</span><span class="fact-val"><!-- EDIT -->Maharashtra , Chandrapur</span></div>
+          </div>
+        </div>
+
+        <!-- Right: story -->
+        <div class="bio-content">
+          <p class="bio-lead">
+            <!-- EDIT: Replace this paragraph with your own introduction -->
+            I'm a first-year Computer Engineering student with a passion for understanding how technology shapes the world around us. Growing up, I was always the kid who wanted to know <em>why</em> things worked — and that curiosity eventually led me here.
+          </p>
+          <p>
+            <!-- EDIT: Your background / what drew you to CS -->
+            My journey into Computer Engineering started when I wrote my first few lines of code in school — a simple Python script that automated something tedious — and I was immediately hooked. The idea that you can describe logic in plain text and have a machine execute it felt like a superpower.
+          </p>
+          <p>
+            <!-- EDIT: Your goals / what you're focusing on now -->
+            Right now I'm focused on building strong fundamentals — data structures, algorithms, web development, and collaborative problem-solving. I believe the best engineers are not just technically sound, but also clear communicators and empathetic teammates.
+          </p>
+
+          <!-- Timeline: key milestones -->
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2023</span>
+                <p><!-- EDIT --> Done schooling from Chanda Public School (CBSE) </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2024</span>
+                <p><!-- EDIT --> Admitted to B.Tech Computer Engineering · Started learning Python &amp; C</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-body">
+                <span class="timeline-year">2025</span>
+                <p><!-- EDIT -->Creaked JEE mains with 85%ile and also got 90%ile in MHTCET. 
+                  Completed first semester · Joined college tech club · Built first web project</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- /bio-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+       ============================================================ -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+
+      <div class="section-label">02 · Skills</div>
+      <h2 class="section-title">What I Know So Far</h2>
+      <p class="section-intro">
+        <!-- EDIT --> A snapshot of the tools, languages, and concepts I've picked up in my first year — and am actively deepening.
+      </p>
+
+      <div class="skills-grid">
+
+        <!-- Skill Category Card -->
+        <div class="skill-card">
+          <div class="skill-card-icon">&#60;/&#62;</div>
+          <h3>Programming Languages</h3>
+          <ul class="skill-list">
+            <li><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" style="--pct:70%"></div></div></li>
+            <li><span class="skill-name">C</span><div class="skill-bar"><div class="skill-fill" style="--pct:60%"></div></div></li>
+            <li><span class="skill-name">C++</span><div class="skill-bar"><div class="skill-fill" style="--pct:45%"></div></div></li>
+            <li><span class="skill-name">HTML &amp; CSS</span><div class="skill-bar"><div class="skill-fill" style="--pct:65%"></div></div></li>
+          </ul>
+        </div>
+
+        <!-- Skill Category Card -->
+        <div class="skill-card">
+          <div class="skill-card-icon">🛠</div>
+          <h3>Tools &amp; Platforms</h3>
+          <ul class="skill-list">
+            <li><span class="skill-name">VS Code</span><div class="skill-bar"><div class="skill-fill" style="--pct:80%"></div></div></li>
+            <li><span class="skill-name">Git &amp; GitHub</span><div class="skill-bar"><div class="skill-fill" style="--pct:55%"></div></div></li>
+            <li><span class="skill-name">Linux (Ubuntu)</span><div class="skill-bar"><div class="skill-fill" style="--pct:40%"></div></div></li>
+            <li><span class="skill-name">MS Office / Google Workspace</span><div class="skill-bar"><div class="skill-fill" style="--pct:75%"></div></div></li>
+          </ul>
+        </div>
+
+        <!-- Skill Category Card -->
+        <div class="skill-card">
+          <div class="skill-card-icon">📐</div>
+          <h3>CS Concepts</h3>
+          <ul class="skill-list">
+            <li><span class="skill-name">Data Structures (Basics)</span><div class="skill-bar"><div class="skill-fill" style="--pct:55%"></div></div></li>
+            <li><span class="skill-name">OOP Principles</span><div class="skill-bar"><div class="skill-fill" style="--pct:50%"></div></div></li>
+            <li><span class="skill-name">Digital Logic Design</span><div class="skill-bar"><div class="skill-fill" style="--pct:60%"></div></div></li>
+            <li><span class="skill-name">Computer Networks (Intro)</span><div class="skill-bar"><div class="skill-fill" style="--pct:35%"></div></div></li>
+          </ul>
+        </div>
+
+        <!-- Skill Category Card -->
+        <div class="skill-card">
+          <div class="skill-card-icon">🧠</div>
+          <h3>Soft Skills</h3>
+          <ul class="skill-list">
+            <li><span class="skill-name">Communication</span><div class="skill-bar"><div class="skill-fill" style="--pct:75%"></div></div></li>
+            <li><span class="skill-name">Team Collaboration</span><div class="skill-bar"><div class="skill-fill" style="--pct:80%"></div></div></li>
+            <li><span class="skill-name">Problem Solving</span><div class="skill-bar"><div class="skill-fill" style="--pct:70%"></div></div></li>
+            <li><span class="skill-name">Time Management</span><div class="skill-bar"><div class="skill-fill" style="--pct:65%"></div></div></li>
+          </ul>
+        </div>
+
+      </div><!-- /skills-grid -->
+
+      <!-- Tag cloud for additional tools -->
+      <div class="tag-cloud">
+        <span class="tag">Canva</span>
+        <span class="tag">Figma (beginner)</span>
+        <span class="tag">Arduino (intro)</span>
+        <span class="tag">Markdown</span>
+        <span class="tag">SQL (basics)</span>
+        <span class="tag">JavaScript (learning)</span>
+        <!-- EDIT: add/remove tags as needed -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+       ============================================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+
+      <div class="section-label">03 · Projects</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <p class="section-intro">
+        <!-- EDIT --> Academic assignments and personal experiments where I put theory into practice.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <div class="project-header">
+            <span class="project-num">01</span>
+            <!-- EDIT: change status to "In Progress" or "Completed" -->
+            <span class="project-status status-done">Completed</span>
+          </div>
+          <h3 class="project-title"><!-- EDIT --> Student Grade Calculator</h3>
+          <p class="project-desc">
+            <!-- EDIT --> A command-line Python application that accepts subject marks, calculates GPA, and displays a formatted result sheet. Built as part of my first-semester programming lab.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">CLI</span>
+            <!-- EDIT: add/remove tech tags -->
+          </div>
+          <div class="project-links">
+            <!-- EDIT: add your GitHub link -->
+            <a href="#" class="project-link">GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <div class="project-header">
+            <span class="project-num">02</span>
+            <span class="project-status status-progress">In Progress</span>
+          </div>
+          <h3 class="project-title"><!-- EDIT --> Personal Portfolio Website</h3>
+          <p class="project-desc">
+            <!-- EDIT --> This very portfolio — built from scratch using HTML, CSS, and vanilla JavaScript. A hands-on project to practice front-end fundamentals and responsive design.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link">GitHub →</a>
+            <a href="#" class="project-link">Live →</a>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card">
+          <div class="project-header">
+            <span class="project-num">03</span>
+            <span class="project-status status-done">Completed</span>
+          </div>
+          <h3 class="project-title"><!-- EDIT --> Binary-to-Decimal Converter</h3>
+          <p class="project-desc">
+            <!-- EDIT --> A small web tool that converts between binary, decimal, octal, and hexadecimal number systems — built while learning Digital Logic Design. Includes step-by-step conversion display.
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link">GitHub →</a>
+            <a href="#" class="project-link">Live →</a>
+          </div>
+        </article>
+
+        <!-- Project Card 4 — Placeholder for future project -->
+        <article class="project-card project-placeholder">
+          <div class="project-header">
+            <span class="project-num">04</span>
+            <span class="project-status status-next">Coming Soon</span>
+          </div>
+          <h3 class="project-title"><!-- EDIT --> Your Next Project</h3>
+          <p class="project-desc">
+            <!-- EDIT --> Something exciting is in the making. Currently exploring ideas around web development, data structures, or IoT. Watch this space!
+          </p>
+          <div class="project-stack">
+            <span class="stack-tag">TBD</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXTRA-CURRICULAR / CO-CURRICULAR SECTION
+       ============================================================ -->
+  <section id="extra" class="section section-alt">
+    <div class="container">
+
+      <div class="section-label">04 · Activities</div>
+      <h2 class="section-title">Beyond the Classroom</h2>
+      <p class="section-intro">
+        <!-- EDIT --> Clubs, events, certifications, and competitions that round out my college experience.
+      </p>
+
+      <div class="extra-grid">
+
+        <!-- Activity Card: Club -->
+        <div class="extra-card">
+          <div class="extra-icon">🖥️</div>
+          <div class="extra-body">
+            <span class="extra-type">Club</span>
+            <h3><!-- EDIT --> College Tech Club</h3>
+            <p><!-- EDIT --> Member of the department's technical club. Participate in weekly sessions on programming challenges, workshops, and collaborative mini-projects.</p>
+            <span class="extra-date"><!-- EDIT --> Aug 2024 – Present</span>
+          </div>
+        </div>
+
+        <!-- Activity Card: Hackathon -->
+        <div class="extra-card">
+          <div class="extra-icon">⚡</div>
+          <div class="extra-body">
+            <span class="extra-type">Hackathon</span>
+            <h3><!-- EDIT --> Internal Hackathon 2025</h3>
+            <p><!-- EDIT --> Participated in a 24-hour college-level hackathon. Built a prototype with my team that addressed a local community problem using a web interface.</p>
+            <span class="extra-date"><!-- EDIT --> Feb 2025</span>
+          </div>
+        </div>
+
+        <!-- Activity Card: Certification -->
+        <div class="extra-card">
+          <div class="extra-icon">🏅</div>
+          <div class="extra-body">
+            <span class="extra-type">Certification</span>
+            <h3><!-- EDIT --> Python for Beginners — NPTEL / Coursera</h3>
+            <p><!-- EDIT --> Completed a 4-week online certification course covering core Python concepts, file handling, and introductory data structures. Score: 85%.</p>
+            <span class="extra-date"><!-- EDIT --> Dec 2024</span>
+          </div>
+        </div>
+
+        <!-- Activity Card: Event -->
+        <div class="extra-card">
+          <div class="extra-icon">🎤</div>
+          <div class="extra-body">
+            <span class="extra-type">Event</span>
+            <h3><!-- EDIT --> Tech Fest — Paper Presentation</h3>
+            <p><!-- EDIT --> Presented a paper on "The Role of AI in Modern Healthcare" at our college annual tech fest. Developed research, slide design, and public speaking skills.</p>
+            <span class="extra-date"><!-- EDIT --> Jan 2025</span>
+          </div>
+        </div>
+
+        <!-- Activity Card: Sport / Other -->
+        <div class="extra-card">
+          <div class="extra-icon">🏆</div>
+          <div class="extra-body">
+            <span class="extra-type">Competition</span>
+            <h3><!-- EDIT --> Quiz Competition — District Level</h3>
+            <p><!-- EDIT --> Reached the semi-final round of a district-level general knowledge and science quiz. Represented college in the inter-college category.</p>
+            <span class="extra-date"><!-- EDIT --> Mar 2025</span>
+          </div>
+        </div>
+
+        <!-- Activity Card: Volunteer / Other -->
+        <div class="extra-card">
+          <div class="extra-icon">🤝</div>
+          <div class="extra-body">
+            <span class="extra-type">Volunteer</span>
+            <h3><!-- EDIT --> NSS / Social Outreach Activity</h3>
+            <p><!-- EDIT --> Volunteered for the college NSS unit in a community awareness drive. Helped organize an e-waste collection campaign across 3 local schools.</p>
+            <span class="extra-date"><!-- EDIT --> Oct 2024</span>
+          </div>
+        </div>
+
+      </div><!-- /extra-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+
+      <div class="section-label">05 · Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-intro">
+        <!-- EDIT --> I'm always open to conversations about tech, collaboration, or just a good problem to solve together.
+      </p>
+
+      <div class="contact-grid">
+        <!-- Contact links -->
+        <div class="contact-links">
+          <a href="mailto:satpute.harshu12@gmail.com" class="contact-item">
+            <!-- EDIT: replace with your email -->
+            <span class="contact-item-icon">✉️</span>
+            <div>
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-val">satpute.harshu12@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" class="contact-item">
+            <!-- EDIT: replace with your LinkedIn URL -->
+            <span class="contact-item-icon">💼</span>
+            <div>
+              <span class="contact-item-label">LinkedIn</span>
+              <span class="contact-item-val">Harsh Satpute/in/yourprofile</span>
+            </div>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-item">
+            <!-- EDIT: replace with your GitHub URL -->
+            <span class="contact-item-icon">🐙</span>
+            <div>
+              <span class="contact-item-label">GitHub</span>
+              <span class="contact-item-val">github.com/yourusername</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Download resume CTA -->
+        <div class="contact-resume">
+          <p>Want the full picture?</p>
+          <a href="#" class="btn btn-primary" download>
+            <!-- EDIT: replace href with your resume PDF path, e.g. "resume.pdf" -->
+            Download Resume ↓
+          </a>
+          <p class="resume-note"><!-- EDIT --> Last updated: April 2025</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <span><!-- EDIT --> Built with ❤️ by Your Name · 2025</span>
+      <span class="footer-back">
+        <a href="#hero">Back to top ↑</a>
+      </span>
+    </div>
+  </footer>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>s
